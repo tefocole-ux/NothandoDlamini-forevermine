@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <link rel="stylesheet" href="css/envelope.css">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A Little Universe For You</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;1,9..144,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<button id="sound" aria-pressed="false">Music off</button>
+
+<section class="scene on" id="welcome">
+  <div class="moon" aria-hidden="true"></div>
+  <h1>I made a little something for you.</h1>
+  <p class="soft">Take your time exploring it.</p>
+  <button class="pill" id="begin">Open your universe</button>
+</section>
+<section class="scene" id="rain">
+  <header><p>Catch a memory</p><small id="count">Tap a photo</small></header>
+  <div id="field"></div>
+  <button class="pill" id="toLetter">There's something I haven't told you…</button>
+</section>
+<div class="veil" id="memory" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+  <div class="sheet"><img id="mImg" alt=""><h3 id="mTitle"></h3><p id="mText"></p><button class="pill" id="mClose">Keep exploring</button></div>
+</div>
+<div class="veil" id="letter" role="dialog" aria-modal="true" aria-label="A letter for you">
+  <div class="sheet"><div id="lBody"></div><button class="pill" id="lClose">Fold the letter</button></div>
+</div>
+<section class="scene" id="quiet"><h2 id="quietText">And there's one question I've been wanting to ask you…</h2></section>
+<section class="scene" id="ask">
+  <div class="heart" aria-hidden="true">💙</div>
+  <h2>Will you be my girlfriend?</h2>
+  <div class="answers"><button class="pill yes">YES! 💙</button><button class="pill yes">I'd love to! 🥹</button></div>
+</section>
+<section class="scene" id="yes">
+  <div id="heartSpace" aria-hidden="true"></div>
+  <h2>You just made my universe brighter.</h2>
+  <p id="final"></p>
+  <p id="date"></p>
+  <button id="again">See it again</button>
+</section>
+
+<script src="js/config.js"></script>
+<script src="js/script.js"></script>
+<script src="js/envelope.js"></script>
+</body>
+</html>

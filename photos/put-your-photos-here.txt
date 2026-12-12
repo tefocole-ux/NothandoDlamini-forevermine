@@ -1,0 +1,1 @@
+Add your photos here, then set each src in js/config.js.
